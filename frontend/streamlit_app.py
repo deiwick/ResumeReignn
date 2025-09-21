@@ -36,7 +36,8 @@ if st.button("Analyze Resume"):
                 "jd_keywords": jd_keywords
             }
             try:
-                response = requests.post("http://localhost:5000/match", json=payload)
+                response = requests.post("https://resume-checker.onrender.com/match", json=payload)
+
                 result = response.json()
 
                 if response.status_code == 200:
