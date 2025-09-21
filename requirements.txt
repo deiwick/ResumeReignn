@@ -1,0 +1,10 @@
+fitz
+flask
+sqlalchemy
+psycopg2-binary
+python-dotenv
+fuzzywuzzy
+streamlit
+requests
+
+
